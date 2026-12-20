@@ -1,12 +1,12 @@
 diff --git a/V2rayNG/app/build.gradle.kts b/V2rayNG/app/build.gradle.kts
-index c61a48e..0452e3c 100644
+index 5e00085..780b13d 100644
 --- a/V2rayNG/app/build.gradle.kts
 +++ b/V2rayNG/app/build.gradle.kts
-@@ -16,25 +16,6 @@ android {
-         versionName = "2.2.4"
-         multiDexEnabled = true
+@@ -26,25 +26,6 @@ android {
+         versionCode = 767
+         versionName = "2.4.7"
  
--        val abiFilterList = (properties["ABI_FILTERS"] as? String)?.split(';')
+-        val abiFilterList = providers.gradleProperty("ABI_FILTERS").orNull?.split(';')
 -        splits {
 -            abi {
 -                isEnable = true
