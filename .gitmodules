@@ -33,3 +33,8 @@
 	url = https://github.com/XTLS/Xray-core
 	branch = main
 	shallow = true
+[submodule "pico-store-lab"]
+	path = apps/pico-store-lab/source
+	url = https://github.com/nkanf-dev/pico-store-lab
+	branch = main
+	shallow = true
